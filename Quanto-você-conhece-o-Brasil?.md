@@ -1,5 +1,3 @@
-# Quanto você conhece o Brasil?
-
 ## 1. Objetivo
 
 O programa contido neste git tem como objetivo demonstrar uma aplicação prática para os algoritmos de busca sequencial aprendidos no primeiro módulo da disciplina Estrutura de Dados II.
