@@ -13,8 +13,8 @@ Foram usados:
 | Nome |       Função de Origem      | Tipo |
 |:----:|:--------------------:|:----:|
 | counter | global |  int(global)    |
-| entries | global | list<string>(Global) |
-| guessing_list | main | list<pair<int,string>> |
+| guessing | global | list<pair<int,string>> |
+| entries | playGame | list<string>(Global) |
 | municipios | main/loadMunicipios | vector<string> |
 | data | loadMunicipios | json(local) |
 | entry | doWhatChildDo/loadEntries | string(local) |
@@ -38,19 +38,23 @@ Foram usados:
 
 | Assinatura |       Descrição      | Return |
 |:----:|:--------------------:|:------:|
-|calcTime(const struct &, const struct &)|  | double |
+| calcTime(const struct &, const struct &)|  | double |
 | cleanData(string s) |  | json |
 | countScore(vector<string> v, string s)|  | void |
 | countTime() |  | int |
 | doWhatChildDo(pid_t d) |  | void |
 | doWhatDadDo(pid_t c) |  | void |
+| exitGame() |  | void |
 | getData() |  | string |
 | getEntries() |  | void |
 | getTopGuessed(list<pair<int, string>> l) |  | vector<pair<int,string>> |
 | loadEntries() |  | void |
 | loadMunicipios() |  | vector <string> |
 | moveToforward(vector<string> m, int p) |  | void |
+| playGame(vector <string> m) |  | void |
+| printMenu() | | void |
 | putFile(string e) |  | void |
+| reportGame(vector<string> m) |  | void |
 | saveGuessing(list<pair<int,string>> g) |  | void |
 | sequencialSearch(vector<string> m, string g) |  | int |
 | showReport(vector<string> m, list<pair<int, string>> g) |  | void |
